@@ -34,7 +34,7 @@
     "eslint-plugin-prettier": "^3.1.0",
     "file-loader": "^5.0.2",
     "prettier": "^1.18.2",
-    "webpack": "^4.41.5",
+    "webpack": "^5.105.2",
     "webpack-cli": "^3.3.10",
     "webpack-dev-server": "^3.11.2"
   }
